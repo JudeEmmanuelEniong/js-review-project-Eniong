@@ -1,2 +1,2 @@
-# JavaScript review project by Jude Emmanuel Eniong
+# JavaScript review project by JUDE EMMANUEL ENIONG
 this project is a review of Javascript concepts, from beginner to advanced.
